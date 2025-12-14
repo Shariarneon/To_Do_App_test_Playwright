@@ -1,0 +1,17 @@
+{
+  "name": "mini_project--to_do_app-with_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test" : "npx playwright test --headed",
+    "to-do": "npx playwright test /tests/to_do_demo1.spec.js --project chromium --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.2"
+  }
+}
